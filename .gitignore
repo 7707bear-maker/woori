@@ -1,0 +1,28 @@
+# Sensitive resident / care center documents (NEVER commit to GitHub)
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.hwp
+*.docx
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+serviceAccountKey.json
+
+# Firebase local cache & logs
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+ui-debug.log
+
+# Dependencies & build caches
+node_modules/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

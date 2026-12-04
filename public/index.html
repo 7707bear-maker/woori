@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="국민건강보험공단 지정 노인장기요양기관 우리요양원. 24시간 전문 간호·요양 케어, 치매·인지 재활 프로그램, 맞춤 식단과 투명한 입소 비용 안내를 제공합니다.">
+  <title>우리요양원 | 어르신의 하루가 따뜻하게 빛나는 장기요양기관</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="우리요양원 홈으로 이동">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12c-2.5 4.5-9.5 9-9.5 9Z"></path>
+            <path d="M12 10v5"></path>
+            <path d="M9.5 12.5h5"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">우리요양원</span>
+          <span class="brand-sub">노인장기요양기관 지정시설</span>
+        </div>
+      </a>
+
+      <nav aria-label="주요 메뉴">
+        <ul class="nav-links">
+          <li><a href="#care">케어 안내</a></li>
+          <li><a href="#facility">시설 둘러보기</a></li>
+          <li><a href="#admission">입소 절차</a></li>
+          <li><a href="#calculator">예상 비용</a></li>
+          <li><a href="#schedule">일과·프로그램</a></li>
+          <li><a href="#contact">상담·오시는 길</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:02-1234-5678" class="header-phone" aria-label="대표 상담 전화">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          02-1234-5678
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm">무료 상담 신청</a>
+      </div>
+
+      <button type="button" id="menuToggle" class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNav" class="mobile-nav">
+      <ul>
+        <li><a href="#care">케어 안내</a></li>
+        <li><a href="#facility">시설 둘러보기</a></li>
+        <li><a href="#admission">입소 절차</a></li>
+        <li><a href="#calculator">예상 비용 계산기</a></li>
+        <li><a href="#schedule">일과·프로그램</a></li>
+        <li><a href="#contact">상담·오시는 길</a></li>
+      </ul>
+      <div class="mobile-nav-actions">
+        <a href="tel:02-1234-5678" class="btn btn-secondary">전화 상담 02-1234-5678</a>
+        <a href="#contact" class="btn btn-primary">무료 입소 상담 신청</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badges">
+            <span class="pill pill-sage">국민건강보험공단 지정 장기요양기관</span>
+            <span class="pill pill-amber">치매전담 · 24시간 안심케어</span>
+          </div>
+          <h1 class="hero-title">
+            어르신의 하루가<br>
+            <span class="accent">편안하고 따뜻하게</span><br>
+            빛나는 우리요양원
+          </h1>
+          <p class="hero-desc">
+            내 부모님을 모시는 마음으로 24시간 전문 간호·요양 인력이 상주하며,
+            어르신 한 분 한 분의 건강 상태와 생활 리듬에 맞춘 존엄 케어를 실천합니다.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary btn-lg">무료 입소·방문 상담</a>
+            <a href="#calculator" class="btn btn-secondary btn-lg">월 예상 비용 계산하기</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>24시간 상주</strong>
+              <span>간호사·요양보호사 전담</span>
+            </div>
+            <div class="highlight-item">
+              <strong>주 1회 이상</strong>
+              <span>체계적 목욕·위생 관리</span>
+            </div>
+            <div class="highlight-item">
+              <strong>보호자 소통</strong>
+              <span>건강·식단·활동 공유</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-frame">
+            <img src="./images/hero.jpg" alt="햇살이 가득한 우리요양원 라운지에서 어르신과 요양보호사가 함께 차를 마시며 담소를 나누는 모습">
+          </div>
+          <div class="hero-floating-card">
+            <div class="floating-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>등급 신청부터 입소까지 무료 도움</strong>
+              <span>장기요양등급이 없으셔도 절차를 함께 안내해 드립니다</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Strengths / Care Pillars -->
+    <section id="care" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Our Care Philosophy</span>
+          <h2 class="section-title">우리요양원이 약속하는 4가지 전문 케어</h2>
+          <p class="section-subtitle">
+            어르신의 신체 건강은 물론 정서적 안정과 존엄한 일상까지 세심하게 돌봅니다.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <h3>24시간 건강·간호 관리</h3>
+            <p>
+              매일 혈압·혈당·체온 등 활력징후를 체크하고 복약 관리를 돕습니다.
+              협력 병원 촉탁의 정기 진료 및 응급 상황 시 신속한 병원 연계를 지원합니다.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                <line x1="15" y1="9" x2="15.01" y2="9"></line>
+              </svg>
+            </div>
+            <h3>치매·인지 맞춤 재활</h3>
+            <p>
+              어르신의 잔존 기능을 유지하고 활력을 되찾을 수 있도록 원예·미술·음악 치료,
+              회상 요법, 실버 체조 등 요일별 맞춤 인지 프로그램을 운영합니다.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <h3>영양 식단 &amp; 목욕·위생 케어</h3>
+            <p>
+              신선한 제철 식재료로 저염·연식·당뇨식 등 개인별 맞춤 식단을 제공하며,
+              주 1회 이상 정기 목욕도움과 침구 살균으로 늘 청결하고 상쾌한 일상을 지킵니다.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>가족 같은 투명한 소통</h3>
+            <p>
+              어르신의 식사량, 건강 변화, 즐거운 프로그램 활동 사진을 보호자님께
+              정기적으로 공유하여 떨어져 있어도 안심하실 수 있습니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facility Showcase -->
+    <section id="facility" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Facility Tour</span>
+          <h2 class="section-title">햇살과 안전이 머무는 쾌적한 공간</h2>
+          <p class="section-subtitle">
+            낙상 방지 설계, 친환경 인테리어, 자연 채광이 어우러진 어르신 친화적 생활 환경을 갖추었습니다.
+          </p>
+        </div>
+
+        <div class="facility-tabs" role="tablist" aria-label="시설 공간 선택">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-room">쾌적한 생활실</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-program">재활·프로그램실</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-lounge">햇살 라운지 &amp; 정원</button>
+        </div>
+
+        <div id="tab-room" class="facility-panel active" role="tabpanel">
+          <div class="facility-img-wrap">
+            <img src="./images/room.jpg" alt="자연 채광이 들어오는 아늑하고 깨끗한 우리요양원 생활실">
+          </div>
+          <div class="facility-info">
+            <h3>집처럼 아늑하고 안전한 생활실</h3>
+            <p>
+              전동 의료용 침대와 개인 수납장, 전 구역 안전 손잡이와 미끄럼 방지 바닥재를 적용해
+              어르신이 편안하게 휴식하고 안전하게 이동하실 수 있습니다.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span>1인실 · 2인실 · 다인실 등 어르신 성향에 맞춘 선택 가능</li>
+              <li><span class="check-dot">✓</span>전 병상 24시간 긴급 호출벨 및 야간 순회 안전 점검</li>
+              <li><span class="check-dot">✓</span>공기청정기·항온항습 관리 및 주간 침구 고온 살균 세탁</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="tab-program" class="facility-panel" role="tabpanel">
+          <div class="facility-img-wrap">
+            <img src="./images/program.jpg" alt="어르신들이 전문 강사와 함께 즐겁게 꽃꽂이 인지 프로그램에 참여하는 모습">
+          </div>
+          <div class="facility-info">
+            <h3>웃음과 활력이 피어나는 프로그램실</h3>
+            <p>
+              넓고 밝은 공동 활동 공간에서 매일 다채로운 인지 자극 활동과 신체 재활 운동을 진행하여
+              어르신들이 이웃과 소통하며 즐거운 하루를 보내실 수 있습니다.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span>원예·미술·노래교실·전통놀이 등 요일별 전문 강사 초빙</li>
+              <li><span class="check-dot">✓</span>어르신 근력 유지와 보행 안정을 돕는 맞춤 실버 체조</li>
+              <li><span class="check-dot">✓</span>매월 생신 잔치 및 계절 나들이·명절 특별 행사 운영</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="tab-lounge" class="facility-panel" role="tabpanel">
+          <div class="facility-img-wrap">
+            <img src="./images/hero.jpg" alt="푸른 정원이 보이는 우리요양원 햇살 라운지">
+          </div>
+          <div class="facility-info">
+            <h3>따스한 햇살이 드는 라운지 &amp; 면회 공간</h3>
+            <p>
+              통창 너머 푸른 나무를 바라보며 따뜻한 차를 나누고, 찾아오신 가족들과
+              편안하고 오붓한 시간을 보내실 수 있는 열린 휴게 공간입니다.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span>휠체어 이동이 편리한 무장애(Barrier-Free) 동선 설계</li>
+              <li><span class="check-dot">✓</span>가족 면회객을 위한 독립 면회 테이블 및 다과 제공</li>
+              <li><span class="check-dot">✓</span>안전하게 산책하며 햇볕을 쬘 수 있는 정원 테라스</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission Steps -->
+    <section id="admission" class="section section-sage">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Admission Guide</span>
+          <h2 class="section-title">처음이라도 걱정 없는 간편한 입소 절차</h2>
+          <p class="section-subtitle">
+            장기요양등급 신청부터 서류 안내까지 전담 사회복지사가 1:1로 친절히 도와드립니다.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>전화 · 방문 상담</h3>
+            <p>어르신의 건강 상태와 생활 습관을 듣고 시설을 직접 둘러보며 맞춤 상담을 진행합니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>장기요양등급 확인</h3>
+            <p>장기요양인정서(시설급여)를 확인합니다. 등급이 아직 없으신 경우 신청 대행 안내를 도와드립니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>건강검진 및 서류 준비</h3>
+            <p>전염성 질환 확인을 위한 입소용 건강진단서, 복용 약 처방전, 신분증 등 필수 서류를 준비합니다.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h3>입소 계약 및 적응 케어</h3>
+            <p>입소 계약 후 담당 요양보호사·간호사가 어르신의 초기 적응과 건강 관리를 밀착 지원합니다.</p>
+          </article>
+        </div>
+
+        <div class="eligibility-banner">
+          <div>
+            <h3>입소 가능 대상 안내</h3>
+            <p>
+              ① 노인장기요양보험 <strong>1~2등급</strong> 판정 어르신 &nbsp;|&nbsp;
+              ② <strong>3~5등급 중 시설급여</strong> 인정을 받으신 어르신 &nbsp;|&nbsp;
+              ③ 등급 신청 대기 중이신 어르신도 사전 상담이 가능합니다.
+            </p>
+          </div>
+          <a href="#contact" class="btn btn-amber">등급·입소 무료 상담</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Cost Calculator -->
+    <section id="calculator" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Transparent Pricing</span>
+          <h2 class="section-title">월 예상 입소 비용 계산기</h2>
+          <p class="section-subtitle">
+            장기요양등급과 본인부담률, 병실 유형을 선택하시면 한 달 예상 납부액을 바로 확인하실 수 있습니다.
+          </p>
+        </div>
+
+        <div class="calc-wrapper">
+          <div class="calc-card">
+            <div class="calc-group">
+              <span class="calc-label">1. 장기요양등급 선택</span>
+              <div class="option-grid" data-calc-group="grade">
+                <button type="button" class="choice-btn" data-value="grade1">
+                  <strong>1등급</strong>
+                  <span>최중증 케어</span>
+                </button>
+                <button type="button" class="choice-btn active" data-value="grade2">
+                  <strong>2등급</strong>
+                  <span>중증 케어</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="grade3">
+                  <strong>3~5등급</strong>
+                  <span>시설급여 인정</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label">2. 본인부담률 구분</span>
+              <div class="option-grid cols-2" data-calc-group="copayRate">
+                <button type="button" class="choice-btn active" data-value="0.2">
+                  <strong>일반 대상자 (20%)</strong>
+                  <span>공단 80% 지원</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="0.12">
+                  <strong>경감 대상자 (12%)</strong>
+                  <span>40% 감경 · 공단 88% 지원</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="0.08">
+                  <strong>경감 대상자 (8%)</strong>
+                  <span>60% 감경 · 공단 92% 지원</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="0">
+                  <strong>기초생활수급자 (0%)</strong>
+                  <span>급여 전액 지원</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-label">3. 희망 생활실 유형</span>
+              <div class="option-grid" data-calc-group="room">
+                <button type="button" class="choice-btn active" data-value="multi">
+                  <strong>다인실 (3~4인)</strong>
+                  <span>상급침실료 없음</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="double">
+                  <strong>2인실</strong>
+                  <span>월 30만원 참고</span>
+                </button>
+                <button type="button" class="choice-btn" data-value="single">
+                  <strong>1인실</strong>
+                  <span>월 60만원 참고</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-result" aria-live="polite">
+            <div>
+              <span class="calc-result-tag">30일 기준 예상 산출 내역</span>
+              <div class="calc-total-label">보호자 월 예상 납부액</div>
+              <div id="calcTotal" class="calc-total-amount">899,400원</div>
+
+              <div class="calc-breakdown">
+                <div class="breakdown-row">
+                  <span>월 장기요양 급여 총액</span>
+                  <strong id="calcBenefitTotal">2,547,000원</strong>
+                </div>
+                <div class="breakdown-row highlight">
+                  <span>국민건강보험공단 지원금</span>
+                  <strong id="calcNhisSupport">-2,037,600원</strong>
+                </div>
+                <div class="breakdown-row">
+                  <span>급여 본인부담금</span>
+                  <strong id="calcCopay">509,400원</strong>
+                </div>
+                <div class="breakdown-row">
+                  <span>비급여 식대·간식비 (참고치)</span>
+                  <strong id="calcMeal">390,000원</strong>
+                </div>
+                <div class="breakdown-row">
+                  <span>상급침실료</span>
+                  <strong id="calcRoom">0원 (추가비용 없음)</strong>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <p class="calc-note">
+                ※ 위 금액은 30일 기준 참고용 모의 계산이며, 실제 납부액은 국민건강보험공단 당해 연도 고시 수가, 월 일수(28~31일), 외박 여부 및 비급여 항목에 따라 달라질 수 있습니다.
+              </p>
+              <a href="#contact" class="btn btn-amber" style="width: 100%;">정확한 맞춤 견적 상담받기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daily Schedule & Weekly Programs -->
+    <section id="schedule" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Daily Life &amp; Programs</span>
+          <h2 class="section-title">규칙적이고 활기찬 우리요양원의 하루</h2>
+          <p class="section-subtitle">
+            균형 잡힌 식사, 즐거운 여가 활동, 체계적인 위생·건강 관리가 자연스럽게 어우러집니다.
+          </p>
+        </div>
+
+        <div class="schedule-grid">
+          <div class="schedule-card">
+            <h3>하루 일과표</h3>
+            <ul class="timeline">
+              <li>
+                <span class="timeline-time">07:30 ~ 09:00</span>
+                <div class="timeline-text">
+                  <strong>기상 · 세면 및 아침 식사</strong>
+                  <span>개인 위생 도움, 따뜻한 아침 식사 및 오전 복약 관리</span>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-time">09:30 ~ 11:30</span>
+                <div class="timeline-text">
+                  <strong>활력징후 체크 &amp; 오전 인지·재활 활동</strong>
+                  <span>혈압·혈당 점검, 실버 체조, 주간 목욕도움 및 이미용 케어</span>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-time">12:00 ~ 13:30</span>
+                <div class="timeline-text">
+                  <strong>점심 식사 및 편안한 휴식</strong>
+                  <span>제철 균형 식단, 구강 청결 관리 및 낮잠 휴식</span>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-time">14:00 ~ 16:30</span>
+                <div class="timeline-text">
+                  <strong>오후 여가 프로그램 &amp; 영양 간식</strong>
+                  <span>미술·음악·원예 활동, 정원 산책, 제철 과일·죽 등 오후 간식</span>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-time">17:30 ~ 21:00</span>
+                <div class="timeline-text">
+                  <strong>저녁 식사 · 자유 여가 및 취침 준비</strong>
+                  <span>저녁 복약, 체위 변경 및 24시간 야간 안전 순회 케어 시작</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="schedule-card">
+            <h3>요일별 특화 프로그램</h3>
+            <div class="program-list">
+              <div class="program-item">
+                <span class="program-day">월요일</span>
+                <h4>실버 건강 체조</h4>
+                <p>관절 스트레칭과 세라밴드 운동으로 근력과 균형 감각 유지</p>
+              </div>
+              <div class="program-item">
+                <span class="program-day">화요일</span>
+                <h4>인지 미술·공예</h4>
+                <p>색칠하기·종이접기·계절 소품 만들기로 소근육과 기억력 자극</p>
+              </div>
+              <div class="program-item">
+                <span class="program-day">수요일</span>
+                <h4>즐거운 음악·노래교실</h4>
+                <p>추억의 옛 노래 함께 부르기 및 리듬 악기 합주로 정서 안정</p>
+              </div>
+              <div class="program-item">
+                <span class="program-day">목요일</span>
+                <h4>원예·회상 치료</h4>
+                <p>꽃꽂이와 식물 가꾸기로 계절감을 느끼고 정서적 활력 증진</p>
+              </div>
+              <div class="program-item">
+                <span class="program-day">금요일</span>
+                <h4>전통놀이 &amp; 영화 감상</h4>
+                <p>윷놀이·투호 등 어울림 활동과 추억의 명화 함께 감상</p>
+              </div>
+              <div class="program-item">
+                <span class="program-day">매주 수시</span>
+                <h4>목욕도움 · 생신 잔치</h4>
+                <p>어르신별 주 1회 이상 정기 목욕 관리 및 매월 따뜻한 생신 축하</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-sage">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 class="section-title">보호자님이 자주 묻는 질문</h2>
+          <p class="section-subtitle">입소 전 궁금하신 사항을 한눈에 정리해 드립니다.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>아직 장기요양등급이 없는데 상담이나 입소 준비가 가능한가요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              네, 가능합니다. 국민건강보험공단에 장기요양인정 신청서를 제출하는 방법부터
+              의사소견서 발급, 공단 방문조사 준비까지 우리요양원 사회복지사가 무료로 상세히 안내해 드립니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>가족 면회와 외출·외박은 어떻게 진행되나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              면회는 매일 오전 10시부터 오후 6시까지 자유롭게 가능하며(사전 연락 권장),
+              어르신의 건강 상태가 양호한 경우 보호자님 동반 하에 외출 및 외박도 신청하실 수 있습니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>입소 중 병원 진료가 필요하면 어떻게 하나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              정기적으로 협력 병원 촉탁의가 시설을 방문해 어르신의 건강을 살피고 처방을 돕습니다.
+              외래 진료나 응급 이송이 필요한 경우 즉시 보호자님께 연락드리고 신속하게 협력 병원으로 연계합니다.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>당뇨·고혈압·연하곤란이 있는 어르신도 맞춤 식사가 제공되나요?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              물론입니다. 입소 시 어르신의 질환과 저작·연하 상태를 꼼꼼히 파악하여
+              일반식 외에도 죽식, 다짐식, 저염식, 당뇨식 등 개인 맞춤형 식단으로 정성껏 준비합니다.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consultation & Location -->
+    <section id="contact" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Contact &amp; Visit</span>
+          <h2 class="section-title">부담 없이 방문하고 상담해 보세요</h2>
+          <p class="section-subtitle">
+            전화 한 통 또는 간단한 상담 신청만으로 시설 투어와 맞춤 비용 안내를 받으실 수 있습니다.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="form-card">
+            <h3>무료 입소·방문 상담 신청</h3>
+            <p class="sub">연락처를 남겨주시면 담당 사회복지사가 정성껏 연락드리겠습니다.</p>
+
+            <form id="consultForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="guardianName">보호자 성함 *</label>
+                  <input type="text" id="guardianName" name="guardianName" placeholder="홍길동" required>
+                </div>
+                <div class="field">
+                  <label for="guardianPhone">연락처 *</label>
+                  <input type="tel" id="guardianPhone" name="guardianPhone" placeholder="010-0000-0000" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="careGrade">어르신 장기요양등급</label>
+                  <select id="careGrade" name="careGrade">
+                    <option value="등급 확인 중 / 미신청">등급 확인 중 / 아직 없음</option>
+                    <option value="1등급">1등급</option>
+                    <option value="2등급">2등급</option>
+                    <option value="3~5등급 (시설급여)">3~5등급 (시설급여)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="visitType">희망 상담 방식</label>
+                  <select id="visitType" name="visitType">
+                    <option value="전화 상담">전화 상담</option>
+                    <option value="직접 방문 투어">직접 방문 투어</option>
+                    <option value="비용 및 등급 절차 문의">비용 및 등급 절차 문의</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="consultMessage">문의 내용 (선택)</label>
+                <textarea id="consultMessage" name="consultMessage" placeholder="어르신의 연세, 거동 상태, 희망 입소 시기 등을 편하게 적어주세요."></textarea>
+              </div>
+
+              <label class="consent-row">
+                <input type="checkbox" id="privacyConsent" required>
+                <span>입소·방문 상담 안내를 위한 개인정보(성함, 연락처) 수집 및 이용에 동의합니다.</span>
+              </label>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">무료 상담 신청하기</button>
+              <div id="formFeedback" class="form-feedback" role="status"></div>
+            </form>
+          </div>
+
+          <div class="info-card">
+            <h3>오시는 길 및 운영 안내</h3>
+            <p class="sub">주말과 공휴일에도 사전 예약 시 시설 방문 상담이 가능합니다.</p>
+
+            <ul class="info-list">
+              <li>
+                <div class="info-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>대표 상담 전화</strong>
+                  <span>02-1234-5678 (연중무휴 09:00 ~ 19:00 상담 가능)</span>
+                </div>
+              </li>
+
+              <li>
+                <div class="info-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <strong>시설 주소</strong>
+                  <span>우리시 행복구 따뜻한로 123, 우리요양원 (지하 주차장 완비)</span>
+                </div>
+              </li>
+
+              <li>
+                <div class="info-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <strong>면회 및 방문 시간</strong>
+                  <span>매일 10:00 ~ 18:00 (방문 전 전화 주시면 더욱 편안히 안내해 드립니다)</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="map-placeholder">
+              <strong>우리요양원 찾아오시는 길</strong>
+              <p>지하철 행복역 2번 출구 도보 5분 · 건물 내 보호자 전용 무료 주차 가능</p>
+              <a href="tel:02-1234-5678" class="btn btn-secondary btn-sm">길 안내 전화 연결</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>우리요양원 (Woori Senior Care)</strong>
+          <p>
+            어르신의 존엄한 노후와 가족의 안심을 최우선으로 생각하는
+            국민건강보험공단 지정 노인장기요양기관입니다.
+          </p>
+        </div>
+        <div class="footer-meta">
+          <div>기관명: 우리요양원 | 장기요양기관 지정시설</div>
+          <div>대표전화: 02-1234-5678 | 주소: 우리시 행복구 따뜻한로 123</div>
+          <div>상담시간: 매일 09:00 ~ 19:00 (연중무휴 입소 문의)</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 우리요양원. All rights reserved.</span>
+        <span>본 홈페이지의 전화번호·주소는 예시 정보이며 원하시는 실제 기관 정보로 바로 수정해 드릴 수 있습니다.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Actions -->
+  <div class="floating-actions" aria-label="빠른 실행 버튼">
+    <a href="tel:02-1234-5678" class="fab fab-call" aria-label="전화 상담 연결" title="전화 상담">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+    </a>
+    <button type="button" id="backToTop" class="fab fab-top" aria-label="맨 위로 이동" title="맨 위로">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
