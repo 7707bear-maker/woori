@@ -4,6 +4,7 @@
 *.xls
 *.csv
 *.hwp
+*.hwpx
 *.docx
 
 # Secrets & environment files
